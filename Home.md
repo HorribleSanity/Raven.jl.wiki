@@ -1,1 +1,29 @@
-Welcome to the Raven.jl wiki!
+# Misc List of things to do
+
+- 3D Shell Coarse Grid
+- 2D Shell Coarse Grid
+- Extruded 2D Coarse Grid
+  - have vertical columns index the fastest
+- Field Array
+- Geometric Factors (conforming meshes)
+  - first order, `wJ`
+  - second order, `wJ`
+  - $\vec{n}$, `wsJ`
+- `vmapM`, `vmapP`
+- `mapB`
+- Geometric mulit-grid
+- Balance Law entropy stable
+- IMEX with 1D solves
+- Approximate Schur Complement
+- Examples
+  - Advection
+  - Dirac Equation
+  - Laplace solved with multi-grid
+  - Balance Law
+    - Shallow Water
+    - Euler
+    - Euler with gravity
+- Documentation
+- Adaptive
+  - Geometric Factors
+  - `vmapM`, `vmapP`
